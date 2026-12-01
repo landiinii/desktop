@@ -13,6 +13,7 @@
     "test:script": "node script/test.mjs script",
     "test": "node script/test.mjs",
     "test:unit": "node script/test.mjs",
+    "test:coverage-snapshot": "node script/coverage-snapshot.mjs",
     "test:setup": "ts-node -P script/tsconfig.json script/test-setup.ts",
     "test:e2e": "npm run test:e2e:packaged --",
     "test:e2e:packaged": "npm run test:e2e:build:packaged && npm run test:e2e:run:packaged --",
